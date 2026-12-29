@@ -1,0 +1,49 @@
+                      precision    recall  f1-score   support
+
+            Speed 20     1.0000    1.0000    1.0000        60
+            Speed 30     0.9945    1.0000    0.9972       720
+            Speed 50     0.9987    0.9960    0.9973       750
+            Speed 60     1.0000    0.9867    0.9933       450
+            Speed 70     1.0000    0.9970    0.9985       660
+            Speed 80     0.9781    0.9937    0.9858       630
+        End speed 80     1.0000    0.9800    0.9899       150
+           Speed 100     0.9912    0.9978    0.9945       450
+           Speed 120     0.9977    0.9822    0.9899       450
+          No passing     1.0000    1.0000    1.0000       480
+    No passing >3.5t     1.0000    0.9985    0.9992       660
+        Right-of-way     0.9813    1.0000    0.9906       420
+       Priority road     0.9985    0.9957    0.9971       690
+               Yield     0.9986    0.9972    0.9979       720
+                Stop     1.0000    1.0000    1.0000       270
+         No vehicles     0.9952    0.9952    0.9952       210
+    >3.5t prohibited     1.0000    1.0000    1.0000       150
+            No entry     1.0000    1.0000    1.0000       360
+     General caution     0.9948    0.9872    0.9910       390
+          Curve left     1.0000    1.0000    1.0000        60
+         Curve right     0.9574    1.0000    0.9783        90
+        Double curve     0.9783    1.0000    0.9890        90
+          Bumpy road     1.0000    0.8000    0.8889       120
+       Slippery road     1.0000    1.0000    1.0000       150
+  Road narrows right     1.0000    0.9889    0.9944        90
+           Road work     0.9496    0.9812    0.9652       480
+     Traffic signals     0.9730    1.0000    0.9863       180
+         Pedestrians     0.9833    0.9833    0.9833        60
+   Children crossing     1.0000    1.0000    1.0000       150
+   Bicycles crossing     1.0000    1.0000    1.0000        90
+            Ice/snow     0.9862    0.9533    0.9695       150
+        Wild animals     0.9963    0.9926    0.9944       270
+      End all limits     1.0000    1.0000    1.0000        60
+          Turn right     1.0000    1.0000    1.0000       210
+           Turn left     0.9917    1.0000    0.9959       120
+          Ahead only     1.0000    1.0000    1.0000       390
+   Straight or right     0.9917    1.0000    0.9959       120
+    Straight or left     0.9836    1.0000    0.9917        60
+          Keep right     1.0000    0.9986    0.9993       690
+           Keep left     0.9677    1.0000    0.9836        90
+          Roundabout     0.9778    0.9778    0.9778        90
+      End no passing     1.0000    1.0000    1.0000        60
+End no passing >3.5t     0.9890    1.0000    0.9945        90
+
+            accuracy                         0.9932     12630
+           macro avg     0.9920    0.9903    0.9908     12630
+        weighted avg     0.9933    0.9932    0.9931     12630
